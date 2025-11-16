@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>750</width>
+    <height>524</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(170, 170, 170);</string>
+   </property>
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>741</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 255, 255);</string>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="tabPlot">
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 192, 114)</string>
+     </property>
+     <attribute name="title">
+      <string>Plot</string>
+     </attribute>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QWidget" name="widgetPlotArea" native="true"/>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QWidget" name="tabArray">
+     <attribute name="title">
+      <string>Array</string>
+     </attribute>
+     <widget class="QTableView" name="tableView">
+      <property name="geometry">
+       <rect>
+        <x>-3</x>
+        <y>0</y>
+        <width>781</width>
+        <height>511</height>
+       </rect>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="panelLeft" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>20</y>
+      <width>161</width>
+      <height>441</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"> background-color: #f7f9fc;
+ border-radius: 0 12px 12px 0;
+ border: 1px solid #d0d0d0;
+ padding: 12px;
+</string>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QLabel" name="labelArray">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(25, 98, 255, 25);
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::NoFrame</enum>
+       </property>
+       <property name="text">
+        <string>Array</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="comboArrays">
+       <property name="styleSheet">
+        <string notr="true">padding: 4px;
+border: 1px solid #ccc;
+border-radius: 6px;
+background-color: #fff;
+</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelProjection">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(25, 98, 255, 25);
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Projection</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QComboBox" name="comboProjection">
+       <property name="styleSheet">
+        <string notr="true">padding: 4px;
+border: 1px solid #ccc;
+border-radius: 6px;
+background-color: #fff;
+</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelScale">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(25, 98, 255, 25);
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Scale</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QDoubleSpinBox" name="spinScale">
+       <property name="styleSheet">
+        <string notr="true">padding: 4px;
+border: 1px solid #ccc;
+border-radius: 6px;
+background-color: #fff;
+</string>
+       </property>
+       <property name="minimum">
+        <double>0.100000000000000</double>
+       </property>
+       <property name="maximum">
+        <double>10.000000000000000</double>
+       </property>
+       <property name="singleStep">
+        <double>0.100000000000000</double>
+       </property>
+       <property name="value">
+        <double>1.000000000000000</double>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelInfo">
+       <property name="styleSheet">
+        <string notr="true">background-color: rgba(25, 98, 255, 25);
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>No data loaded</string>
+       </property>
+       <property name="wordWrap">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnUpdatePlot">
+       <property name="styleSheet">
+        <string notr="true">QPushButton#btnUpdatePlot {
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+QPushButton#btnUpdatePlot:hover {
+    background-color: #357ab8;
+}
+</string>
+       </property>
+       <property name="text">
+        <string>Update Plot</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>750</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>File</string>
+    </property>
+    <addaction name="actionOpenLocalFile"/>
+    <addaction name="separator"/>
+    <addaction name="actionOpenRemoteFile"/>
+   </widget>
+   <widget class="QMenu" name="menuView">
+    <property name="title">
+     <string>View</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuSettings">
+    <property name="title">
+     <string>Settings</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuHelp">
+    <property name="title">
+     <string>Help</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuLayout">
+    <property name="title">
+     <string>Layout</string>
+    </property>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuView"/>
+   <addaction name="menuLayout"/>
+   <addaction name="menuSettings"/>
+   <addaction name="menuHelp"/>
+  </widget>
+  <action name="actionOpenLocalFile">
+   <property name="text">
+    <string>Open local file</string>
+   </property>
+  </action>
+  <action name="actionOpenRemoteFile">
+   <property name="text">
+    <string>Open remote file</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

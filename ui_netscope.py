@@ -10,12 +10,12 @@ class Ui_MainWindow(object):
         self.centralwidget.setStyleSheet("background-color: rgb(170, 170, 170);")
         self.centralwidget.setObjectName("centralwidget")
 
-        # === Головний layout ===
+        # === main layout ===
         self.mainLayout = QtWidgets.QHBoxLayout(self.centralwidget)
         self.mainLayout.setContentsMargins(0, 0, 0, 0)
         self.mainLayout.setSpacing(0)
 
-        # === Ліва панель ===
+        # === left toolbar ===
         self.panelLeft = QtWidgets.QWidget(parent=self.centralwidget)
         self.panelLeft.setStyleSheet("""
             background-color: #f7f9fc;
@@ -91,6 +91,18 @@ class Ui_MainWindow(object):
         self.tabWidget = QtWidgets.QTabWidget(parent=self.centralwidget)
         self.tabWidget.setStyleSheet("background-color: rgb(255, 255, 255);")
         self.tabWidget.setObjectName("tabWidget")
+        self.tabWidget.setStyleSheet("""
+            QTabBar::tab {
+                background: #eee;
+                color: black;
+                padding: 6px;
+                font-weight: bold;
+            }
+            QTabBar::tab:selected {
+                background: #fff;
+                border: 1px solid #4a90e2;
+            }
+        """)
 
         self.tabPlot = QtWidgets.QWidget()
         self.tabPlot.setStyleSheet("color: rgb(0, 0, 0); background-color: #ffffff; border: 1px solid;")
@@ -111,9 +123,10 @@ class Ui_MainWindow(object):
         layoutArray.addWidget(self.tableView)
         self.tabWidget.addTab(self.tabArray, "Array")
 
-        # === Додаємо в layout ===
+        # === Adding into layout ===
         self.mainLayout.addWidget(self.panelLeft)
         self.mainLayout.addWidget(self.tabWidget)
+
 
         MainWindow.setCentralWidget(self.centralwidget)
         self.statusbar = QtWidgets.QStatusBar(parent=MainWindow)

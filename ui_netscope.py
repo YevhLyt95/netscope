@@ -145,12 +145,19 @@ class Ui_MainWindow(object):
         self.menuHelp.setObjectName("menuHelp")
         self.menuLayout = QtWidgets.QMenu(parent=self.menubar)
         self.menuLayout.setObjectName("menuLayout")
+        self.menubar.setStyleSheet("background-color: #f0f0f0; color: black;")
+
         MainWindow.setMenuBar(self.menubar)
 
         self.actionOpenLocalFile = QtGui.QAction(parent=MainWindow)
         self.actionOpenLocalFile.setObjectName("actionOpenLocalFile")
         self.actionOpenRemoteFile = QtGui.QAction(parent=MainWindow)
         self.actionOpenRemoteFile.setObjectName("actionOpenRemoteFile")
+        self.menuFile.setTitle("File")
+        self.menuView.setTitle("View")
+        self.menuLayout.setTitle("Layout")
+        self.menuSettings.setTitle("Settings")
+        self.menuHelp.setTitle("Help")
         self.menuFile.addAction(self.actionOpenLocalFile)
         self.menuFile.addSeparator()
         self.menuFile.addAction(self.actionOpenRemoteFile)
@@ -159,6 +166,7 @@ class Ui_MainWindow(object):
         self.menubar.addAction(self.menuLayout.menuAction())
         self.menubar.addAction(self.menuSettings.menuAction())
         self.menubar.addAction(self.menuHelp.menuAction())
+        MainWindow.setMenuBar(self.menubar)
 
         self.retranslateUi(MainWindow)
         self.tabWidget.setCurrentIndex(1)

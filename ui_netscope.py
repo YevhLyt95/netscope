@@ -158,6 +158,8 @@ class Ui_MainWindow(object):
         self.menuLayout.setTitle("Layout")
         self.menuSettings.setTitle("Settings")
         self.menuHelp.setTitle("Help")
+        self.actionOpenLocalFile.setText("Open Local File")
+        self.actionOpenRemoteFile.setText("Open Remote File")
         self.menuFile.addAction(self.actionOpenLocalFile)
         self.menuFile.addSeparator()
         self.menuFile.addAction(self.actionOpenRemoteFile)

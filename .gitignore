@@ -1,1 +1,8 @@
 .vs/
+*.pyc
+__pycache__/
+*.log
+*.sqlite
+*.db
+*.DS_Store
+.env

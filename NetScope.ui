@@ -20,41 +20,48 @@
    <widget class="QTabWidget" name="tabWidget">
     <property name="geometry">
      <rect>
-      <x>0</x>
+      <x>170</x>
       <y>0</y>
-      <width>741</width>
-      <height>21</height>
+      <width>581</width>
+      <height>471</height>
      </rect>
     </property>
     <property name="styleSheet">
      <string notr="true">background-color: rgb(255, 255, 255);</string>
     </property>
     <property name="currentIndex">
-     <number>0</number>
+     <number>1</number>
     </property>
     <widget class="QWidget" name="tabPlot">
      <property name="styleSheet">
-      <string notr="true">color: rgb(255, 192, 114)</string>
+      <string notr="true">color: rgb(0, 0, 0);
+background: #ffff;
+border: 1px solid;</string>
      </property>
      <attribute name="title">
       <string>Plot</string>
      </attribute>
-     <layout class="QGridLayout" name="gridLayout">
-      <item row="0" column="0">
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
        <widget class="QWidget" name="widgetPlotArea" native="true"/>
       </item>
      </layout>
     </widget>
     <widget class="QWidget" name="tabArray">
+     <property name="styleSheet">
+      <string notr="true">color: rgb(0, 0, 0);
+background:rgb(255, 255, 255);
+border: 1px solid;</string>
+     </property>
      <attribute name="title">
       <string>Array</string>
      </attribute>
      <widget class="QTableView" name="tableView">
       <property name="geometry">
        <rect>
-        <x>-3</x>
+        <x>7</x>
         <y>0</y>
-        <width>781</width>
+        <width>771</width>
         <height>511</height>
        </rect>
       </property>
@@ -65,9 +72,9 @@
     <property name="geometry">
      <rect>
       <x>0</x>
-      <y>20</y>
+      <y>0</y>
       <width>161</width>
-      <height>441</height>
+      <height>471</height>
      </rect>
     </property>
     <property name="styleSheet">
@@ -161,6 +168,7 @@ background-color: #fff;
 border: 1px solid #ccc;
 border-radius: 6px;
 background-color: #fff;
+color: rgb(0, 0, 0);
 </string>
        </property>
        <property name="minimum">
